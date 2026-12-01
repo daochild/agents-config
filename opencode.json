@@ -9,7 +9,8 @@
     "instructions/rules/spec-based-docs.md",
     "instructions/rules/prompt-sanity-guard.md",
     "instructions/rules/harness-engineering.md",
-    "instructions/rules/nvidia-skillspector-check.md"
+    "instructions/rules/nvidia-skillspector-check.md",
+    "instructions/rules/cloud-instructions-fallback.md"
   ],
   "skills": {
     "paths": [

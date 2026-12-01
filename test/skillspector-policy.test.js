@@ -14,6 +14,7 @@ const ALWAYS_ON_RULES = [
   'instructions/rules/prompt-sanity-guard.md',
   'instructions/rules/harness-engineering.md',
   skillspectorRule,
+  'instructions/rules/cloud-instructions-fallback.md',
 ];
 
 function escapeRe(value) {
@@ -34,7 +35,7 @@ test('opencode always-on instructions include every documented harness and skill
   for (const rule of ALWAYS_ON_RULES) {
     assert.match(agents, new RegExp(escapeRe(rule)));
   }
-  assert.match(agents, /five always-on rules/);
+  assert.match(agents, /six always-on rules/);
 });
 
 test('find-skills and CONTRIBUTING point skill contributors at Skillspector', () => {

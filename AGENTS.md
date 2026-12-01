@@ -56,7 +56,7 @@ for any feature/change that touches multiple modules or is medium/high risk.
 | Component             | Path                                                                | OpenCode registration      |
 |-----------------------|---------------------------------------------------------------------|----------------------------|
 | Methodology skill     | `instructions/skills/sdlc-regulatory/SKILL.md`                      | auto via `skills.paths`    |
-| Always-on rules       | `instructions/rules/sdlc-gates.md`, `spec-based-docs.md`, `prompt-sanity-guard.md` | `instructions` array |
+| Always-on rules       | `instructions/rules/sdlc-gates.md`, `spec-based-docs.md`, `prompt-sanity-guard.md`, `harness-engineering.md`, `nvidia-skillspector-check.md`, `cloud-instructions-fallback.md` | `instructions` array |
 | Orchestrator subagent | `instructions/agent/sdlc-orchestrator.md`                           | `agent` + `command.sdlc`   |
 | Role subagents (×9)   | `instructions/agent/sdlc-{analyst,pm,architect,sm,dev,qa,security,reviewer,auditor}.md` | `agent` entries |
 | `/sdlc` slash command | `instructions/command/sdlc.md`                                      | `command.sdlc.template`    |
@@ -113,10 +113,11 @@ agents-config/
 
 ## Linking
 
-- OpenCode loads `opencode.json` → `instructions`: `AGENTS.md` plus five always-on rules
+- OpenCode loads `opencode.json` → `instructions`: `AGENTS.md` plus six always-on rules
   (`instructions/rules/sdlc-gates.md`, `instructions/rules/spec-based-docs.md`,
   `instructions/rules/prompt-sanity-guard.md`, `instructions/rules/harness-engineering.md`,
-  `instructions/rules/nvidia-skillspector-check.md`).
+  `instructions/rules/nvidia-skillspector-check.md`,
+  `instructions/rules/cloud-instructions-fallback.md`).
   Skills are discovered only from `skills.paths` → `instructions/skills`.
 - Prompt-injection guard: dependency `@daochild/prompt-sanity@0.1.1`, skill `prompt-sanity`,
   CLI `npm run prompt-sanity:check` — see `SECURITY.md` and `prompt-sanity-guard` rule.
