@@ -1,6 +1,6 @@
 {
   "name": "@daochild/agents-config",
-  "version": "2.5.0",
+  "version": "2.5.1",
   "description": "Shared, version-controlled configuration for AI coding agents: layout, skills, subagents, commands, rules, and an always-on AI-driven SDLC governance framework.",
   "keywords": [
     "ai-agents",
@@ -33,6 +33,7 @@
   "author": "Pavlo Bolhar <pavlo.bolhar@proton.me>",
   "type": "commonjs",
   "main": "index.js",
+  "packageManager": "pnpm@12.25.1",
   "scripts": {
     "test": "node --test",
     "sdlc:check": "node scripts/sdlc-session-check.js",
